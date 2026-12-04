@@ -1,9 +1,9 @@
 ---
-name: unslop-animation
+name: unslop-ai-animations
 description: Turn clean, generic-looking code animation ("AI slop" motion such as thin uniform strokes, perfect shapes, flat backgrounds and sine-wave wiggles) into hand-drawn animation with six switchable layers. The layers are ink weight, wobble geometry, offset fill and shadow, paper and grain, boil on twos, and real physics. Also renders a before/after social video (clean next to hand-drawn, then each layer switched on one at a time). Use when someone wants canvas or SVG animation to feel hand-made, asks to "unslop", "make it look hand-drawn", "less vector", "less AI-looking", or wants a before/after or "how it's made" clip of an animation.
 ---
 
-# Unslop animation
+# Unslop AI Animations
 
 Clean vector animation reads as generated: every line is the same width, every curve is perfect, the background is
 flat, and things wiggle on a sine wave. A hand-drawn film differs in six specific ways. This skill adds them as

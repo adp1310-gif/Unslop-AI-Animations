@@ -1,4 +1,4 @@
-# unslop-animation
+# Unslop AI Animations
 
 **A skill to unslop your AI animation.** Clean code animation looks generated: every line is the same width, every
 curve is perfect, the background is flat, and things wiggle on a sine wave. This skill adds the six things a
@@ -34,7 +34,7 @@ a time. The full-quality video is [`media/before-after-16x9.mp4`](media/before-a
 ## Use it as a Claude Code skill
 
 ```bash
-git clone https://github.com/adp1310-gif/unslop-animation ~/.claude/skills/unslop-animation
+git clone https://github.com/adp1310-gif/Unslop-AI-Animations ~/.claude/skills/unslop-ai-animations
 ```
 
 Then ask Claude to "unslop this animation", "make it look hand-drawn" or "make a before/after video of my animation".
