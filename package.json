@@ -1,0 +1,14 @@
+{
+  "name": "unslop-animation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Six layers that turn clean vector canvas animation into hand-drawn animation, plus a before/after video renderer.",
+  "scripts": {
+    "render": "node scripts/render.mjs examples/before-after.html"
+  },
+  "dependencies": {
+    "puppeteer-core": "^24"
+  },
+  "license": "MIT"
+}
