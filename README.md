@@ -6,10 +6,19 @@ hand-drawn film has, as layers you can switch on one at a time:
 
 **ink weight · wobble geometry · offset fill + shadow · paper + grain · boil on twos · real physics**
 
-![Clean vector next to hand-drawn](media/poster.jpg)
+![The same fish, clean vector next to hand-drawn, then each layer switched on one at a time](media/before-after.gif)
 
-The demo video is [`media/before-after-16x9.mp4`](media/before-after-16x9.mp4). It shows the same fish drawn with the
-same code: clean vector, then each layer added.
+The same fish, drawn by the same code. First clean vector next to hand-drawn, then the six layers switched on one at
+a time. The full-quality video is [`media/before-after-16x9.mp4`](media/before-after-16x9.mp4) (1920×1080, 15 s).
+
+| Layer | Clean vector | Hand-drawn |
+|---|---|---|
+| Ink weight | thin, even grey stroke | dark ink line that swells and thins like pen pressure |
+| Wobble geometry | perfect curves | seeded, slightly uneven shapes that bend, not jitter |
+| Offset fill + shadow | colour exactly inside the line | colour misregistered off the line, with a hard ink shadow |
+| Paper + grain | flat background | tinted, ruled paper with grain over the whole frame |
+| Boil on twos | identical frames | 12 new drawings a second, each with fresh marks |
+| Real physics | sine-wave wiggle | a simulated swing with weight, lag and settle |
 
 ## What's inside
 
